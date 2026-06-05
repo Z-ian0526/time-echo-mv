@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="时光回声">
+  <rect width="512" height="512" rx="64" fill="#211714"/>
+  <rect x="76" y="96" width="360" height="248" rx="28" fill="#30231e" stroke="#f3bd56" stroke-width="18"/>
+  <circle cx="256" cy="220" r="82" fill="#e37a3b"/>
+  <circle cx="256" cy="220" r="36" fill="#211714"/>
+  <path d="M162 394h188" stroke="#f3bd56" stroke-width="26" stroke-linecap="round"/>
+  <path d="M184 394l-34 48M328 394l34 48" stroke="#d8bf95" stroke-width="22" stroke-linecap="round"/>
+  <text x="256" y="252" text-anchor="middle" font-size="112" font-family="Microsoft YaHei, sans-serif" font-weight="800" fill="#fff4df">声</text>
+</svg>

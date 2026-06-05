@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#231915" />
+    <title>时光回声</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css?v=20260605-speech-agent" />
+    <style>
+      :root {
+        --bg: #211714;
+        --panel: #33251f;
+        --text: #fff4df;
+        --muted: #e3c99a;
+        --gold: #f4c35f;
+        --line: rgba(255, 230, 180, 0.24);
+        font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; color: var(--text); background: var(--bg); }
+      button { font: inherit; color: inherit; cursor: pointer; }
+      .app { width: min(100%, 900px); margin: 0 auto; padding: 18px 16px 44px; }
+      .home, .search-page, .section, .mv-list { display: grid; gap: 18px; }
+      .brand { display: flex; align-items: center; gap: 10px; }
+      .brand-mark, .mv-number { display: grid; place-items: center; color: #211714; background: var(--gold); font-weight: 900; }
+      .brand-mark { width: 44px; height: 44px; border-radius: 8px; font-size: 24px; }
+      h1, h2, h3, p { margin: 0; }
+      h1 { font-size: 30px; }
+      h2 { font-size: clamp(34px, 9vw, 52px); }
+      h3 { font-size: clamp(28px, 7.5vw, 42px); }
+      .subtitle, .meta, .help-text { color: var(--muted); font-size: clamp(20px, 5.4vw, 28px); line-height: 1.45; }
+      .brand .subtitle { font-size: 18px; }
+      .search-entry { min-height: 150px; display: grid; gap: 14px; padding: 22px; border: 2px solid rgba(244,195,95,.72); border-radius: 8px; background: rgba(51,37,31,.96); text-align: left; }
+      .search-entry strong { display: block; font-size: clamp(40px, 10vw, 62px); line-height: 1.15; }
+      .search-entry span span { display: block; margin-top: 8px; color: var(--muted); font-size: clamp(22px, 5.8vw, 30px); }
+      .big-action { min-height: 78px; display: grid; place-items: center; border-radius: 8px; color: #211714; background: var(--gold); font-size: 34px; font-weight: 900; }
+      .section-title-line { display: flex; align-items: end; justify-content: space-between; gap: 12px; }
+      .section-title-line span { color: var(--gold); font-size: 24px; font-weight: 900; }
+      .mv-row { width: 100%; min-height: 132px; display: grid; grid-template-columns: 58px 1fr; align-items: center; gap: 14px; padding: 18px; border: 2px solid var(--line); border-radius: 8px; background: rgba(51,37,31,.94); text-align: left; }
+      .mv-number { width: 48px; height: 48px; border-radius: 50%; font-size: 26px; }
+      .link-label { margin-top: 8px; color: var(--gold); font-size: 26px; font-weight: 900; }
+      .back { width: fit-content; min-height: 68px; padding: 0 22px; border: 2px solid var(--line); border-radius: 8px; background: rgba(51,37,31,.94); font-size: 28px; }
+      .record-button { min-height: 210px; display: grid; place-items: center; gap: 10px; padding: 24px; border: 3px solid rgba(244,195,95,.82); border-radius: 8px; color: #211714; background: var(--gold); user-select: none; }
+      .record-button strong { font-size: clamp(44px, 12vw, 72px); line-height: 1.05; }
+      .record-button span { font-size: 30px; font-weight: 900; }
+      .record-button.recording { color: var(--text); background: #9a3e38; }
+      .record-button:active { transform: scale(.99); background: #e9b34d; }
+      .record-button.disabled { color: var(--text); background: rgba(70,51,41,.96); border-color: var(--line); }
+      .record-hint { color: #ffe1a3; font-size: clamp(24px, 6vw, 34px); line-height: 1.45; text-align: center; }
+      .agent-heard { display: grid; gap: 8px; padding: 18px 20px; border: 2px solid var(--line); border-radius: 8px; background: rgba(51,37,31,.94); }
+      .agent-heard strong { color: var(--gold); font-size: 26px; }
+      .agent-heard span { color: var(--text); font-size: 32px; line-height: 1.35; }
+      .toast { position: fixed; left: 50%; bottom: 24px; z-index: 10; display: none; width: min(560px, calc(100% - 36px)); min-height: 72px; place-items: center; padding: 14px 18px; transform: translateX(-50%); border-radius: 8px; color: #211714; background: #ffe1a3; font-size: 28px; font-weight: 900; text-align: center; }
+      .toast.show { display: grid; }
+    </style>
+  </head>
+  <body>
+    <main id="app" class="app" aria-live="polite"></main>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js?v=20260605-speech-agent"></script>
+  </body>
+</html>

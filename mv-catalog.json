@@ -1,0 +1,202 @@
+[
+  {
+    "id": "dong-fang-hong",
+    "order": 1,
+    "title": "东方红",
+    "artist": "王春燕 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2016/04/30/VIDEtqk0ymExaKXlBQlhom87160430.shtml",
+    "lyrics": [],
+    "keywords": ["东方红", "王春燕", "央视网", "红歌"],
+    "features": ["红歌", "经典", "独唱", "央视"]
+  },
+  {
+    "id": "mei-you-gong-chan-dang",
+    "order": 2,
+    "title": "没有共产党就没有新中国",
+    "artist": "国防微视频 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2025/08/20/VIDEx0iYlhcuGPKn1WMGIc0s250820.shtml",
+    "lyrics": [],
+    "keywords": ["没有共产党就没有新中国", "国防微视频", "央视网", "红歌"],
+    "features": ["红歌", "合唱", "经典", "央视"]
+  },
+  {
+    "id": "ge-chang-zu-guo",
+    "order": 3,
+    "title": "歌唱祖国",
+    "artist": "中央音乐学院交响乐团、合唱团 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2021/09/10/VIDE9PA9uSbSb0zwIreb07Iv210910.shtml",
+    "lyrics": [],
+    "keywords": ["歌唱祖国", "中央音乐学院", "合唱团", "央视网", "祖国"],
+    "features": ["祖国", "红歌", "合唱", "交响乐", "央视"]
+  },
+  {
+    "id": "wo-de-zu-guo",
+    "order": 4,
+    "title": "我的祖国",
+    "artist": "金婷婷 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2021/08/17/VIDE4JQDy7kQXtQNR9ZabgsY210817.shtml",
+    "lyrics": [],
+    "keywords": ["我的祖国", "金婷婷", "央视网", "祖国"],
+    "features": ["祖国", "女声", "经典", "央视"]
+  },
+  {
+    "id": "she-hui-zhu-yi-hao",
+    "order": 5,
+    "title": "社会主义好",
+    "artist": "中央音乐学院交响乐团、合唱团 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2021/09/10/VIDEZA02cKyqnlRzPnYTPCk4210910.shtml",
+    "lyrics": [],
+    "keywords": ["社会主义好", "中央音乐学院", "合唱团", "央视网", "红歌"],
+    "features": ["红歌", "合唱", "交响乐", "央视"]
+  },
+  {
+    "id": "da-hai-hang-xing-kao-duo-shou",
+    "order": 6,
+    "title": "大海航行靠舵手",
+    "artist": "朱风奇 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2019/06/05/VIDEj3z0Oi642hMTbvPP8xnB190605.shtml",
+    "lyrics": [],
+    "keywords": ["大海航行靠舵手", "朱风奇", "央视网", "红歌"],
+    "features": ["红歌", "男声", "经典", "央视"]
+  },
+  {
+    "id": "bei-jing-de-jin-shan-shang",
+    "order": 7,
+    "title": "北京的金山上",
+    "artist": "才旦卓玛 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2021/02/27/VIDENjTXd01QxMU2w1rQcOEP210227.shtml",
+    "lyrics": [],
+    "keywords": ["北京的金山上", "才旦卓玛", "央视网", "老歌"],
+    "features": ["老歌", "女声", "民族", "经典", "央视"]
+  },
+  {
+    "id": "nan-ni-wan",
+    "order": 8,
+    "title": "南泥湾",
+    "artist": "金霖 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2021/12/08/VIDE8WxOkRZiYudR4cFefAhx211208.shtml",
+    "lyrics": [],
+    "keywords": ["南泥湾", "金霖", "央视网", "红歌"],
+    "features": ["红歌", "女声", "经典", "央视"]
+  },
+  {
+    "id": "xiu-hong-qi",
+    "order": 9,
+    "title": "绣红旗",
+    "artist": "王莉、伊泓远、曲丹 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2021/06/30/VIDEBmdssWv1yuKSjHmDgz6k210630.shtml",
+    "lyrics": [],
+    "keywords": ["绣红旗", "王莉", "伊泓远", "曲丹", "央视网", "红歌"],
+    "features": ["红歌", "女声", "歌剧", "经典", "央视"]
+  },
+  {
+    "id": "hong-mei-zan",
+    "order": 10,
+    "title": "红梅赞",
+    "artist": "王莉 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2021/06/30/VIDExe0vXhCt7vRYJArFVyAp210630.shtml",
+    "lyrics": [],
+    "keywords": ["红梅赞", "王莉", "央视网", "红歌"],
+    "features": ["红歌", "女声", "歌剧", "经典", "央视"]
+  },
+  {
+    "id": "ying-shan-hong",
+    "order": 11,
+    "title": "映山红",
+    "artist": "央视频",
+    "mvUrl": "https://w.yangshipin.cn/video?type=0&vid=w000020rvzq",
+    "lyrics": [],
+    "keywords": ["映山红", "央视频", "红歌"],
+    "features": ["红歌", "女声", "经典", "央视频"]
+  },
+  {
+    "id": "shi-song-hong-jun",
+    "order": 12,
+    "title": "十送红军",
+    "artist": "降央卓玛 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2020/04/25/VIDEv1bD4aq1WknvoRNV4HWw200425.shtml",
+    "lyrics": [],
+    "keywords": ["十送红军", "降央卓玛", "央视网", "红军", "红歌"],
+    "features": ["红军", "红歌", "女声", "经典", "央视"]
+  },
+  {
+    "id": "hong-hu-shui-lang-da-lang",
+    "order": 13,
+    "title": "洪湖水浪打浪",
+    "artist": "王庆爽 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2020/04/17/VIDEqCFiodBRAdpEctgcMtNm200417.shtml",
+    "lyrics": [],
+    "keywords": ["洪湖水浪打浪", "王庆爽", "央视网", "洪湖"],
+    "features": ["老歌", "女声", "歌剧", "经典", "央视"]
+  },
+  {
+    "id": "liu-yang-he",
+    "order": 14,
+    "title": "浏阳河",
+    "artist": "陈黎 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2024/06/08/VIDE9P9ozW8cqj0ieiNNzVAJ240608.shtml",
+    "lyrics": [],
+    "keywords": ["浏阳河", "陈黎", "央视网", "老歌"],
+    "features": ["老歌", "女声", "经典", "央视"]
+  },
+  {
+    "id": "cao-yuan-shang-sheng-qi-bu-luo-de-tai-yang",
+    "order": 15,
+    "title": "草原上升起不落的太阳",
+    "artist": "春雷 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2023/07/22/VIDEDn5jiJQw93oYoeFIAJJU230722.shtml",
+    "lyrics": [],
+    "keywords": ["草原上升起不落的太阳", "春雷", "央视网", "草原"],
+    "features": ["草原", "男声", "民族", "经典", "央视"]
+  },
+  {
+    "id": "zai-na-tao-hua-sheng-kai-de-di-fang",
+    "order": 16,
+    "title": "在那桃花盛开的地方",
+    "artist": "蒋大为 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2021/07/21/VIDEJYZ6ashmBzLxEgr8sNmk210721.shtml",
+    "lyrics": [],
+    "keywords": ["在那桃花盛开的地方", "蒋大为", "央视网", "桃花"],
+    "features": ["老歌", "男声", "经典", "央视"]
+  },
+  {
+    "id": "fu-qin",
+    "order": 17,
+    "title": "父亲",
+    "artist": "刘和刚 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2020/05/19/VIDEwrOgeB7tcGusOLkfqyX4200519.shtml",
+    "lyrics": [],
+    "keywords": ["父亲", "刘和刚", "央视网", "亲情"],
+    "features": ["亲情", "父亲", "男声", "央视"]
+  },
+  {
+    "id": "mu-qin",
+    "order": 18,
+    "title": "母亲",
+    "artist": "阎维文 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2019/10/24/VIDES3GPi3NnzKFpKbSkqxYl191024.shtml",
+    "lyrics": [],
+    "keywords": ["母亲", "阎维文", "央视网", "亲情"],
+    "features": ["亲情", "母亲", "男声", "央视"]
+  },
+  {
+    "id": "ma-ma-de-wen",
+    "order": 19,
+    "title": "妈妈的吻",
+    "artist": "程琳 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2023/11/18/VIDEImJIoqhsgXJSFaBFZMiN231118.shtml",
+    "lyrics": [],
+    "keywords": ["妈妈的吻", "程琳", "央视网", "亲情"],
+    "features": ["亲情", "妈妈", "女声", "央视"]
+  },
+  {
+    "id": "zhu-guang-li-de-ma-ma",
+    "order": 20,
+    "title": "烛光里的妈妈",
+    "artist": "杭天琪 / 央视网",
+    "mvUrl": "https://tv.cctv.com/2025/11/29/VIDEqZtp4Ote1YEgZcbE4AwC251129.shtml",
+    "lyrics": [],
+    "keywords": ["烛光里的妈妈", "杭天琪", "央视网", "亲情"],
+    "features": ["亲情", "妈妈", "女声", "央视"]
+  }
+]

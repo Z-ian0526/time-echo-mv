@@ -1,0 +1,18 @@
+{
+  "name": "时光回声",
+  "short_name": "时光回声",
+  "description": "专为长辈设计的怀旧老歌 MV 平台",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#231915",
+  "theme_color": "#231915",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
